@@ -1,6 +1,7 @@
 
 **PWC Power BI Virtual work experience- Call Center Trends**
-![image](https://github.com/user-attachments/assets/cdd50c99-0eb3-4490-a549-495a59269086)
+![image](https://github.com/user-attachments/assets/021b69ae-8e36-4214-b8e6-02a60accdc4e)
+
 
 
 
