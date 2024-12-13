@@ -5,7 +5,7 @@
 
 
 
-**Table of Contents** :
+**Table of Contents** 
 
 *  Problem Statement
 
@@ -21,7 +21,7 @@
 
 *  Insights
 
-Problem Statement
+**Problem Statement**
 
 * Track Customer Satisfaction – Visualize overall satisfaction levels for improvement.
 
@@ -34,7 +34,7 @@ Problem Statement
 
 * Enhance Decision-Making – Provide actionable insights via interactive visualizations for better service and operations.
 
-** Data source**
+**Data source**
 
 Dataset used for this task was presented by PWC and call center trends dataset:
 
