@@ -98,7 +98,7 @@ Data visualization for the data analysis (DAX) was done in Microsoft Power BI De
 
 Shows visualizations from Call Center Trends :
 
-![image](https://github.com/user-attachments/assets/ced1b7fb-7b2f-40a6-b831-cdd8da290ef4)
+![image](https://github.com/user-attachments/assets/d07cc859-7189-4a85-a987-03df02da773c)
 
 
 **Insights**
