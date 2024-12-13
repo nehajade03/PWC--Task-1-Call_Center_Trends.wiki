@@ -94,7 +94,7 @@ Data Visualization (Dashboard) :
 
 Data visualization for the data analysis (DAX) was done in Microsoft Power BI Desktop:
 
-Dashboard: 
+**Dashboard:**
 
 Shows visualizations from Call Center Trends :
 
